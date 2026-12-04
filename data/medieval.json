@@ -1,0 +1,268 @@
+[
+  {
+    "id": "medieval-1",
+    "title": "Harshavardhana & Successor States",
+    "date": "c. 606–750 CE",
+    "description": "Harshavardhana united much of northern India under his rule, while regional powers such as the Chalukyas and Pallavas shaped the political and cultural landscape of the Deccan and South India.",
+    "image": "assets/harsha.jpg",
+    "wikiTitle": "Harsha",
+    "dynasty": "Vardhana",
+    "capital": "Kannauj",
+    "region": "Northern Gangetic Plain",
+    "lat": 27.0553,
+    "lng": 79.9142,
+    "datasetSource": "Survey of India Historical Records & ASI Epigraphia Indica",
+    "keyFacts": [
+      "Transition era from classical unity to regional power balance",
+      "Chalukya king Pulakeshin II checked Harsha's expansion at the Narmada River",
+      "Pallavas established magnificent rock-cut shore temples at Mamallapuram"
+    ]
+  },
+  {
+    "id": "medieval-2",
+    "title": "Gurjara-Pratihara Empire",
+    "date": "c. 750–1036 CE",
+    "description": "One of the dominant powers of early medieval northern India, the Gurjara-Pratiharas controlled vast territories and played a central role in the struggle for Kannauj.",
+    "image": "assets/pratihara.jpg",
+    "wikiTitle": "Gurjara-Pratihara_dynasty",
+    "dynasty": "Gurjara-Pratihara",
+    "capital": "Kannauj & Gwalior",
+    "region": "Northern & Western India",
+    "lat": 26.2183,
+    "lng": 78.1828,
+    "datasetSource": "Archaeological Survey of India (ASI) Gwalior Sub-Circle & Imperial Gazetteer",
+    "keyFacts": [
+      "Dominated the Tripartite Struggle for Kannauj against Palas and Rashtrakutas",
+      "Successfully resisted early Arab incursions east of the Indus River",
+      "Built ornate open-pavilion temples including Bateshwar and Osian clusters"
+    ]
+  },
+  {
+    "id": "medieval-3",
+    "title": "Chola Empire",
+    "date": "c. 850–1279 CE",
+    "description": "The Chola Empire became a dominant power in southern India, renowned for its naval strength, overseas trade, grand temple architecture, and achievements in administration and art.",
+    "image": "assets/chola.jpg",
+    "wikiTitle": "Chola_dynasty",
+    "dynasty": "Chola",
+    "capital": "Thanjavur & Gangaikonda Cholapuram",
+    "region": "Tamilakam & Bay of Bengal Littoral",
+    "lat": 10.7828,
+    "lng": 79.1318,
+    "datasetSource": "Archaeological Survey of India (ASI) Southern Circle & UNESCO Great Living Chola Temples",
+    "keyFacts": [
+      "Established supreme maritime trade routes spanning the Bay of Bengal to Srivijaya",
+      "Constructed architectural masterworks like the Brihadisvara Temple at Thanjavur",
+      "Pioneered village-level democratic assemblies recorded in the Uttaramerur inscriptions"
+    ]
+  },
+  {
+    "id": "medieval-4",
+    "title": "The Delhi Sultanate",
+    "date": "c. 1206–1526 CE",
+    "description": "The Delhi Sultanate was a succession of five ruling dynasties that controlled large parts of northern India for more than three centuries, introducing new administrative and architectural traditions.",
+    "image": "assets/delhi.jpg",
+    "wikiTitle": "Delhi_Sultanate",
+    "dynasty": "Mamluk, Khalji, Tughlaq, Sayyid, Lodi",
+    "capital": "Delhi (Qila Rai Pithora / Mehrauli)",
+    "region": "Northern India & Indo-Gangetic Basin",
+    "lat": 28.5244,
+    "lng": 77.1855,
+    "datasetSource": "Archaeological Survey of India (ASI) Delhi Circle & UNESCO Qutb Complex",
+    "keyFacts": [
+      "Comprised five dynasties: Mamluk, Khalji, Tughlaq, Sayyid, and Lodi",
+      "Pioneered Indo-Islamic architecture including the Qutb Minar and Alai Darwaza",
+      "Introduced centralized market reforms and postal networks across northern India"
+    ]
+  },
+  {
+    "id": "medieval-5",
+    "title": "Rajputana Dynasties",
+    "date": "c. 7th–18th Century",
+    "description": "Rajput kingdoms emerged as influential regional powers across northern and western India, renowned for majestic hill forts, martial traditions, and distinctive courtly art.",
+    "image": "assets/rajput.jpg",
+    "wikiTitle": "Rajput",
+    "dynasty": "Sisodia, Rathore, Chauhan, Kachhwaha",
+    "capital": "Chittorgarh & Amer",
+    "region": "Rajasthan & Western India",
+    "lat": 24.8879,
+    "lng": 74.6269,
+    "datasetSource": "Archaeological Survey of India (ASI) Jaipur Circle & UNESCO Hill Forts of Rajasthan",
+    "keyFacts": [
+      "Constructed world-famous hill fortresses such as Chittorgarh, Kumbhalgarh, and Mehrangarh",
+      "Celebrated for legends of valor, resistance, and patronage of Mewar and Marwar miniature painting",
+      "Maintained autonomous regional governance and built sophisticated water-harvesting stepwells"
+    ]
+  },
+  {
+    "id": "medieval-6",
+    "title": "Vijayanagara Empire",
+    "date": "c. 1336–1646 CE",
+    "description": "Founded in the 14th century in southern India, the Vijayanagara Empire grew into a glorious political and cultural superpower with its cosmopolitan capital at Hampi on the Tungabhadra River.",
+    "image": "assets/vijayanagara.jpg",
+    "wikiTitle": "Vijayanagara_Empire",
+    "dynasty": "Sangama, Saluva, Tuluva, Aravidu",
+    "capital": "Vijayanagara (Hampi)",
+    "region": "Peninsular South India & Deccan",
+    "lat": 15.3350,
+    "lng": 76.4600,
+    "datasetSource": "Archaeological Survey of India (ASI) Hampi Mini Circle & UNESCO Group of Monuments at Hampi",
+    "keyFacts": [
+      "Capital city Hampi was one of the largest and wealthiest metropolises in the medieval world",
+      "Golden age under Emperor Krishnadevaraya of the Tuluva dynasty (1509–1529)",
+      "Built the iconic stone chariot and musical pillars of the Vijaya Vittala temple"
+    ]
+  },
+  {
+    "id": "medieval-7",
+    "title": "Mughal Empire",
+    "date": "c. 1526–1857 CE",
+    "description": "Founded by Babur in 1526, the Mughal Empire unified almost the entire Indian subcontinent under sophisticated administrative systems, leaving an indelible mark on architecture, cuisine, and literature.",
+    "image": "assets/mughal.jpg",
+    "wikiTitle": "Mughal_Empire",
+    "dynasty": "Mughal",
+    "capital": "Agra, Fatehpur Sikri & Shahjahanabad (Delhi)",
+    "region": "Subcontinental India",
+    "lat": 27.1751,
+    "lng": 78.0421,
+    "datasetSource": "Archaeological Survey of India (ASI) Agra Circle & UNESCO Taj Mahal / Red Fort Inventory",
+    "keyFacts": [
+      "Instituted the Mansabdari administrative framework and Todar Mal's revenue survey system",
+      "Akbar fostered Sulh-i-kul (universal peace) and religious synthesis at the Ibadat Khana",
+      "Constructed monumental masterpieces including the Taj Mahal, Red Fort, and Humayun's Tomb"
+    ]
+  },
+  {
+    "id": "medieval-8",
+    "title": "Maratha Empire",
+    "date": "c. 1674–1818 CE",
+    "description": "Emerging under Chhatrapati Shivaji Maharaj, the Marathas pioneered guerrilla warfare and naval defense, expanding from the Western Ghats into a pan-Indian confederacy.",
+    "image": "assets/maratha.jpg",
+    "wikiTitle": "Maratha_Empire",
+    "dynasty": "Bhosle & Peshwa Confederacy",
+    "capital": "Raigad & Pune (Shaniwar Wada)",
+    "region": "Maharashtra, Deccan & Central India",
+    "lat": 18.2346,
+    "lng": 73.4446,
+    "datasetSource": "Archaeological Survey of India (ASI) Mumbai Circle & Raigad Development Authority",
+    "keyFacts": [
+      "Founded by Chhatrapati Shivaji Maharaj with coronation at the formidable hill fortress of Raigad in 1674",
+      "Pioneered Ganimi Kava (guerrilla warfare tactics) adapted to mountainous terrain",
+      "Under the Peshwas, expanded into a vast confederacy ruling much of central and northern India"
+    ]
+  },
+  {
+    "id": "medieval-9",
+    "title": "Pala Empire & Nalanda Mahavihara",
+    "date": "c. 750–1161 CE",
+    "description": "The Buddhist rulers of Bengal and Bihar who revived Nalanda University, founded Vikramashila, and established flourishing diplomatic relations across Southeast Asia.",
+    "image": "assets/Rectangle 51.png",
+    "wikiTitle": "Pala_Empire",
+    "dynasty": "Pala",
+    "capital": "Gauda (Lakhnauti) & Pataliputra",
+    "region": "Bengal & Bihar",
+    "lat": 24.8607,
+    "lng": 88.1364,
+    "datasetSource": "Archaeological Survey of India (ASI) Kolkata Circle & Nalanda Excavation Records",
+    "keyFacts": [
+      "Founded by Gopala who was chosen by assembly, ending regional anarchy (matsyanyaya)",
+      "Emperors Dharmapala and Devapala were great patrons of Mahayana and Tantric Buddhist scholarship",
+      "Patronized the internationally renowned Pala school of cast bronze and stone sculpture"
+    ]
+  },
+  {
+    "id": "medieval-10",
+    "title": "Rashtrakuta Empire & Kailasa Temple",
+    "date": "c. 753–982 CE",
+    "description": "Deccan superpower whose emperor Krishna I carved the monolithic Kailasa Temple out of solid cliff rock at Ellora; praised by Arab chronicles as one of the four world empires.",
+    "image": "assets/ancient-stupa.jpg",
+    "wikiTitle": "Rashtrakuta_dynasty",
+    "dynasty": "Rashtrakuta",
+    "capital": "Manyakheta (Malkhed)",
+    "region": "Deccan Plateau & Central India",
+    "lat": 17.1866,
+    "lng": 77.1517,
+    "datasetSource": "Archaeological Survey of India (ASI) Aurangabad Circle & UNESCO Ellora Caves",
+    "keyFacts": [
+      "Carved Cave 16 (Kailasa Temple) at Ellora, the world's largest monolithic rock excavation",
+      "King Amoghavarsha I authored the Kavirajamarga, the earliest extant landmark in Kannada literature",
+      "Arab geographer Al-Masudi described the Rashtrakuta Balhara as the pre-eminent king of India"
+    ]
+  },
+  {
+    "id": "medieval-11",
+    "title": "Hoysala Empire of Dwarasamudra",
+    "date": "c. 1026–1343 CE",
+    "description": "Reigned over the southern Deccan from Belur and Halebidu, renowned for micro-carved soapstone temples featuring ornate star-shaped sanctums.",
+    "image": "assets/Rectangle 67.png",
+    "wikiTitle": "Hoysala_Empire",
+    "dynasty": "Hoysala",
+    "capital": "Dwarasamudra (Halebidu) & Belur",
+    "region": "Karnataka (Malnad & Deccan)",
+    "lat": 13.2188,
+    "lng": 75.9934,
+    "datasetSource": "Archaeological Survey of India (ASI) Bangalore Circle & UNESCO Hoysala Sacred Ensembles",
+    "keyFacts": [
+      "King Vishnuvardhana commissioned the Chennakeshava Temple at Belur following historic military victories",
+      "Temples at Belur, Halebidu, and Somanathapura inscribed on UNESCO World Heritage List",
+      "Distinguished by signed artist friezes by master sculptors like Mallitamma and Dasoja"
+    ]
+  },
+  {
+    "id": "medieval-12",
+    "title": "Kakatiya Dynasty of Warangal",
+    "date": "c. 1163–1323 CE",
+    "description": "Ruled the eastern Deccan plateau, famous for Warangal Fort with monumental granite Keerthi Toranas, the Ramappa Temple, and Queen Rudrama Devi's reign.",
+    "image": "assets/Rectangle 56.png",
+    "wikiTitle": "Kakatiya_dynasty",
+    "dynasty": "Kakatiya",
+    "capital": "Orugallu (Warangal)",
+    "region": "Telangana & Eastern Deccan",
+    "lat": 17.9689,
+    "lng": 79.5941,
+    "datasetSource": "Archaeological Survey of India (ASI) Hyderabad Circle & UNESCO Ramappa Temple Record",
+    "keyFacts": [
+      "Ruled by Rani Rudrama Devi, one of the few prominent reigning queens in Indian history",
+      "Built the Ramappa Temple (floating bricks) and the famous Warangal Fort concentric stone walls",
+      "Constructed expansive chain irrigation tanks like Pakhal Lake and Ramappa Lake supporting agriculture"
+    ]
+  },
+  {
+    "id": "medieval-13",
+    "title": "Bahmani Sultanate of the Deccan",
+    "date": "c. 1347–1527 CE",
+    "description": "First independent Muslim state in the Deccan, celebrated for massive fortified citadels at Gulbarga and Bidar, Mahmud Gawan's collegiate madrasa, and Persianate arts.",
+    "image": "assets/Rectangle 64.png",
+    "wikiTitle": "Bahmani_Sultanate",
+    "dynasty": "Bahmani",
+    "capital": "Ahsanabad (Gulbarga) & Muhammadabad (Bidar)",
+    "region": "Northern Deccan Plateau",
+    "lat": 17.3297,
+    "lng": 76.8343,
+    "datasetSource": "Archaeological Survey of India (ASI) Dharwad Circle & Bidar Fort Gazetteer",
+    "keyFacts": [
+      "Founded by Ala-ud-Din Bahman Shah in revolt against Muhammad bin Tughlaq",
+      "Mahmud Gawan founded a three-storey residential Islamic college (Madrasa) with a 3,000-manuscript library",
+      "Later fragmented into the five illustrious Deccan Sultanates of Bijapur, Golconda, Ahmadnagar, Bidar, and Berar"
+    ]
+  },
+  {
+    "id": "medieval-14",
+    "title": "Ahom Kingdom of Assam",
+    "date": "c. 1228–1826 CE",
+    "description": "Reigned in the Brahmaputra valley for nearly 600 years, establishing a sovereign kingdom that successfully repelled 17 successive Mughal military invasions.",
+    "image": "assets/ancient-maurya.jpg",
+    "wikiTitle": "Ahom_kingdom",
+    "dynasty": "Ahom",
+    "capital": "Charaideo & Garhgaon (Sivasagar)",
+    "region": "Brahmaputra Valley (Assam)",
+    "lat": 26.9634,
+    "lng": 94.6369,
+    "datasetSource": "Archaeological Survey of India (ASI) Guwahati Circle & UNESCO Charaideo Maidams",
+    "keyFacts": [
+      "General Lachit Borphukan led the famous 1671 naval victory against Mughal forces at the Battle of Saraighat",
+      "Maintained detailed historical chronicles called Buranjis in Ahom and Assamese languages",
+      "Royal burial mounds (Charaideo Maidams) inscribed as India's premier northeastern UNESCO World Heritage site"
+    ]
+  }
+]

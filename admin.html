@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eventurion — Administrator Dashboard</title>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="forms.css">
+</head>
+<body>
+  <main class="form-page">
+    <nav class="form-nav">
+      <a class="brand" href="index.html">EVENTURION</a>
+      <a href="index.html">Home</a>
+      <a href="ancient.html">Ancient India</a>
+      <a href="medieval.html">Medieval India</a>
+      <a href="modern.html">Modern India</a>
+      <a href="index.html#empires-map-section">Empires Map</a>
+      <a href="feedback.html">Feedback</a>
+      <a href="admin.html" aria-current="page">Admin</a>
+    </nav>
+
+    <header class="form-heading admin-header">
+      <div class="eyebrow">ADMINISTRATION CONSOLE</div>
+      <h1>Community Submissions</h1>
+      <p>Review visitor feedback, moderate historical corrections, and approve or reject submissions stored in MongoDB or local data files.</p>
+    </header>
+
+    <!-- Stat overview cards -->
+    <div class="stat-cards">
+      <div class="stat-card">
+        <div class="stat-val" id="stat-total-fb">0</div>
+        <div class="stat-lbl">Feedback Submissions</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-val" id="stat-total-sg">0</div>
+        <div class="stat-lbl">Historical Corrections</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-val" id="stat-pending">0</div>
+        <div class="stat-lbl">Pending Review</div>
+      </div>
+    </div>
+
+    <!-- Tab navigation -->
+    <div class="admin-tabs">
+      <button class="admin-tab active" id="tab-feedback-btn" type="button">Website Feedback</button>
+      <button class="admin-tab" id="tab-suggestions-btn" type="button">Historical Suggestions</button>
+    </div>
+
+    <!-- Status filter controls -->
+    <div class="admin-filters">
+      <span>Filter status:</span>
+      <button class="filter-btn active" data-filter="all" type="button">All</button>
+      <button class="filter-btn" data-filter="pending" type="button">Pending</button>
+      <button class="filter-btn" data-filter="approved" type="button">Approved</button>
+      <button class="filter-btn" data-filter="rejected" type="button">Rejected</button>
+    </div>
+
+    <!-- Active view container -->
+    <section id="admin-content-section">
+      <div id="admin-table-container">
+        <p class="section-subtitle">Loading records from server…</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="admin.js" defer></script>
+</body>
+</html>

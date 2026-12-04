@@ -1,0 +1,306 @@
+[
+  {
+    "id": "modern-1",
+    "title": "Company Rule & Early Reform",
+    "date": "1800–1856",
+    "year": 1818,
+    "description": "British East India Company power spread across the subcontinent, while changes in education, social law and transport began to reshape society.",
+    "image": "assets/modern-hero.jpg",
+    "wikiTitle": "Company_rule_in_India",
+    "capital": "Fort William (Calcutta)",
+    "region": "Bengal & Colonial Presidencies",
+    "lat": 22.5542,
+    "lng": 88.3377,
+    "datasetSource": "Imperial Gazetteer of India & National Archives of India Record Series",
+    "keyFacts": [
+      "Subjugated major regional powers through subsidiary alliances and doctrine of lapse",
+      "Raja Ram Mohan Roy championed social reforms leading to the abolition of Sati in 1829",
+      "Inaugurated India's first passenger railway between Bombay and Thane in 1853"
+    ]
+  },
+  {
+    "id": "modern-2",
+    "title": "Revolt of 1857",
+    "date": "1857–1858",
+    "year": 1857,
+    "description": "A major uprising against East India Company rule that led to the British Crown taking direct control of India.",
+    "image": "assets/modern-resistance.jpg",
+    "wikiTitle": "Indian_Rebellion_of_1857",
+    "capital": "Meerut & Delhi",
+    "region": "Northern & Central India",
+    "lat": 28.9845,
+    "lng": 77.7064,
+    "datasetSource": "Survey of India Historical Records & National Archives of India (1857 Mutiny Records)",
+    "keyFacts": [
+      "Ignited by sepoys in Meerut and spread swiftly to Delhi, Kanpur, Lucknow, and Jhansi",
+      "Rani Lakshmibai of Jhansi, Tatya Tope, and Kunwar Singh emerged as legendary military leaders",
+      "Ended Company governance with Queen Victoria's 1858 Proclamation transferring rule to the British Crown"
+    ]
+  },
+  {
+    "id": "modern-3",
+    "title": "Nationalist Awakening",
+    "date": "1885–1919",
+    "year": 1905,
+    "description": "The founding of the Indian National Congress and the Swadeshi movement helped build a nationwide political movement.",
+    "image": "assets/modern-hero.jpg",
+    "wikiTitle": "Indian_National_Congress",
+    "capital": "Gokuldas Tejpal College (Bombay)",
+    "region": "Pan-India Presidencies",
+    "lat": 18.9667,
+    "lng": 72.8258,
+    "datasetSource": "National Archives of India & Nehru Memorial Museum and Library",
+    "keyFacts": [
+      "Formed in Bombay in December 1885 under the presidency of Womesh Chandra Bonnerjee",
+      "The 1905 Partition of Bengal triggered the widespread Swadeshi and Boycott movement",
+      "Early leaders like Dadabhai Naoroji formulated the 'Drain of Wealth' economic critique"
+    ]
+  },
+  {
+    "id": "modern-4",
+    "title": "Non-Cooperation & Satyagraha",
+    "date": "1920–1942",
+    "year": 1920,
+    "description": "Mass campaigns of nonviolent resistance, including the Salt March, mobilised millions against colonial rule.",
+    "image": "assets/modern-satyagraha.jpg",
+    "wikiTitle": "Non-cooperation_movement",
+    "capital": "Sabarmati Ashram (Ahmedabad) & Dandi",
+    "region": "Gujarat & Pan-India",
+    "lat": 20.9517,
+    "lng": 72.8028,
+    "datasetSource": "National Gandhi Museum Archives & Archaeological Survey of India (Dandi National Memorial)",
+    "keyFacts": [
+      "Mahatma Gandhi launched the Non-Cooperation Movement uniting Khilafat and nationalist causes",
+      "The 1930 Salt Satyagraha marched 240 miles from Sabarmati to Dandi, defying colonial salt monopolies",
+      "Transformed the freedom struggle from elite petitions into an unprecedented mass grassroots movement"
+    ]
+  },
+  {
+    "id": "modern-5",
+    "title": "Quit India & Independence",
+    "date": "1942–1947",
+    "year": 1947,
+    "description": "The Quit India movement and the final years of colonial rule culminated in independence in August 1947.",
+    "image": "assets/modern-gandhi.jpg",
+    "wikiTitle": "Quit_India_Movement",
+    "capital": "Gowalia Tank Maidan (Bombay) & Red Fort (Delhi)",
+    "region": "National Capital & Pan-India",
+    "lat": 28.6562,
+    "lng": 77.2410,
+    "datasetSource": "National Archives of India (Transfer of Power Documents)",
+    "keyFacts": [
+      "Launched on 8 August 1942 with the historic rallying cry 'Do or Die' (Karo ya Maro)",
+      "Thousands of parallel underground governments emerged, including Satara and Midnapore",
+      "Achieved national sovereignty on midnight of 15 August 1947 as Jawaharlal Nehru delivered the 'Tryst with Destiny'"
+    ]
+  },
+  {
+    "id": "modern-6",
+    "title": "Constitution & Republic",
+    "date": "1947–1950",
+    "year": 1950,
+    "description": "India adopted its Constitution on 26 November 1949 and became a sovereign democratic republic on 26 January 1950.",
+    "image": "assets/Modern India.png",
+    "wikiTitle": "Constitution_of_India",
+    "capital": "Constituent Assembly, Central Hall (New Delhi)",
+    "region": "New Delhi",
+    "lat": 28.6172,
+    "lng": 77.2081,
+    "datasetSource": "Parliament of India Archives & National Portal of India Historical Records",
+    "keyFacts": [
+      "Drafted by the Drafting Committee chaired by Dr. Bhimrao Ramji Ambedkar",
+      "World's longest written national constitution, guaranteeing fundamental rights and universal adult suffrage",
+      "Formally entered into force on 26 January 1950, commemorated annually as Republic Day"
+    ]
+  },
+  {
+    "id": "modern-7",
+    "title": "Green Revolution & Space Research",
+    "date": "1960s–1980s",
+    "year": 1969,
+    "description": "Agricultural innovations raised food production, while ISRO, founded in 1969, advanced India’s space programme.",
+    "image": "assets/modern-green.jpg",
+    "wikiTitle": "Green_Revolution_in_India",
+    "capital": "Bengaluru (ISRO HQ) & Punjab Agrarian Belt",
+    "region": "Punjab, Haryana & Karnataka",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "datasetSource": "Indian Council of Agricultural Research (ICAR) & ISRO Historic Archive",
+    "keyFacts": [
+      "Led by M. S. Swaminathan, introducing high-yielding wheat and rice varieties to ensure national food security",
+      "Dr. Vikram Sarabhai founded ISRO in 1969 to harness space technology for societal development",
+      "Launched India's first domestic satellite, Aryabhata, into orbit on 19 April 1975"
+    ]
+  },
+  {
+    "id": "modern-8",
+    "title": "Economic Liberalisation",
+    "date": "1991 onwards",
+    "year": 1991,
+    "description": "Economic reforms reduced restrictions on trade and investment, dismantling the License Raj and integrating India with the global market.",
+    "image": "assets/modern-hero.jpg",
+    "wikiTitle": "Economic_liberalisation_in_India",
+    "capital": "Ministry of Finance & Reserve Bank of India (Mumbai)",
+    "region": "Financial Metropolises of India",
+    "lat": 18.9256,
+    "lng": 72.8324,
+    "datasetSource": "Reserve Bank of India (RBI) Archives & World Bank Economic Development Data",
+    "keyFacts": [
+      "Spearheaded by Prime Minister P. V. Narasimha Rao and Finance Minister Dr. Manmohan Singh",
+      "Dismantled industrial licensing, lowered import tariffs, and opened doors to foreign direct investment",
+      "Catalyzed exponential growth in software exports, information technology, and manufacturing services"
+    ]
+  },
+  {
+    "id": "modern-9",
+    "title": "Digital India & Tech Infrastructure",
+    "date": "2000s–2020s",
+    "year": 2015,
+    "description": "Growth in software engineering, telecommunications and digital public infrastructure transformed citizen services and electronic commerce.",
+    "image": "assets/Modern India.png",
+    "wikiTitle": "Digital_India",
+    "capital": "Cyberabad & Electronic City (Bengaluru)",
+    "region": "National Digital Public Infrastructure",
+    "lat": 17.4435,
+    "lng": 78.3772,
+    "datasetSource": "Ministry of Electronics and Information Technology (MeitY) & National Payments Corporation of India (NPCI)",
+    "keyFacts": [
+      "Pioneered the 'India Stack': Aadhaar biometric identity, e-KYC, and Unified Payments Interface (UPI)",
+      "UPI grew into the world's leading real-time digital payments ecosystem processing billions of transactions monthly",
+      "Accelerated high-speed fiber broadband and mobile internet connectivity across rural and urban districts"
+    ]
+  },
+  {
+    "id": "modern-10",
+    "title": "Space Exploration & New Horizons",
+    "date": "2010s–2020s",
+    "year": 2023,
+    "description": "Chandrayaan-3 achieved a historic soft landing near the Moon’s south polar region in August 2023, confirming India as an elite global space explorer.",
+    "image": "assets/modern-lunar.jpg",
+    "wikiTitle": "Chandrayaan-3",
+    "capital": "Satish Dhawan Space Centre (Sriharikota)",
+    "region": "Andhra Coast & Lunar South Pole",
+    "lat": 13.7199,
+    "lng": 80.2304,
+    "datasetSource": "Indian Space Research Organisation (ISRO) Official Mission Log",
+    "keyFacts": [
+      "On 23 August 2023, the Vikram lander touched down safely at 'Shiv Shakti Point' near the lunar south pole",
+      "Pragyan rover rolled out to perform in-situ elemental composition and lunar soil thermophysical analysis",
+      "Made India the first nation to soft-land near the Moon's rugged south polar region"
+    ]
+  },
+  {
+    "id": "modern-11",
+    "title": "Battle of Plassey",
+    "date": "1757",
+    "year": 1818,
+    "description": "Decisive battle on the banks of the Bhagirathi River that laid the territorial foundation of British East India Company hegemony in India.",
+    "image": "assets/modern-hero.jpg",
+    "wikiTitle": "Battle_of_Plassey",
+    "capital": "Palashi (Nadia, Bengal)",
+    "region": "Bengal Subah",
+    "lat": 23.7944,
+    "lng": 88.2575,
+    "datasetSource": "Archaeological Survey of India (ASI) Kolkata Circle & Imperial Record Office",
+    "keyFacts": [
+      "Fought on 23 June 1757 between Nawab Siraj-ud-Daulah and Robert Clive's Company forces",
+      "Mir Jafar's defection enabled the British to overcome overwhelming numerical disadvantage",
+      "Yielded complete fiscal control over Bengal, the wealthiest province of the Indian subcontinent"
+    ]
+  },
+  {
+    "id": "modern-12",
+    "title": "Anglo-Mysore Wars & Rocket Artillery",
+    "date": "1767–1799",
+    "year": 1818,
+    "description": "Fierce military struggles between the Kingdom of Mysore under Hyder Ali and Tipu Sultan and the expanding forces of the British East India Company.",
+    "image": "assets/modern-resistance.jpg",
+    "wikiTitle": "Anglo-Mysore_Wars",
+    "capital": "Srirangapatna (Mysore)",
+    "region": "Carnatic & Southern Deccan",
+    "lat": 12.4237,
+    "lng": 76.6953,
+    "datasetSource": "Archaeological Survey of India (ASI) Bangalore Circle & Mysore State Gazetteer",
+    "keyFacts": [
+      "Pioneered iron-cased military rocket artillery that severely challenged British infantry squares",
+      "Tipu Sultan ('The Tiger of Mysore') modernized the state through foreign diplomacy and silk sericulture",
+      "Ended with the historic Siege of Srirangapatna in 1799 where Tipu Sultan fell defending his fortress"
+    ]
+  },
+  {
+    "id": "modern-13",
+    "title": "Indian Renaissance & Social Reform",
+    "date": "1828–1856",
+    "year": 1829,
+    "description": "Intellectual awakening in 19th-century Bengal that challenged orthodox societal customs, promoted modern education, and pioneered social legislation.",
+    "image": "assets/modern-hero.jpg",
+    "wikiTitle": "Bengal_Renaissance",
+    "capital": "Kolkata (Calcutta)",
+    "region": "Bengal",
+    "lat": 22.5697,
+    "lng": 88.3697,
+    "datasetSource": "National Library of India Archives & Asiatic Society Records",
+    "keyFacts": [
+      "Raja Ram Mohan Roy founded the Brahmo Samaj in 1828, advocating monotheism and rational inquiry",
+      "Sati Regulation Act enacted in 1829 declaring widow burning illegal and punishable",
+      "Ishwar Chandra Vidyasagar championed widow remarriage, leading to the landmark 1856 Remarriage Act"
+    ]
+  },
+  {
+    "id": "modern-14",
+    "title": "Indian National Army & Subhas Chandra Bose",
+    "date": "1942–1945",
+    "year": 1942,
+    "description": "Netaji Subhas Chandra Bose established the Azad Hind Government and mobilized the Indian National Army (INA) to liberate India by armed struggle.",
+    "image": "assets/modern-resistance.jpg",
+    "wikiTitle": "Indian_National_Army",
+    "capital": "Moirang (Manipur) & Singapore",
+    "region": "Northeast Frontier & Southeast Asia",
+    "lat": 24.5854,
+    "lng": 93.7432,
+    "datasetSource": "INA Memorial Museum (Moirang) & National Archives of India Netaji Files",
+    "keyFacts": [
+      "Netaji rallied troops with immortal slogans 'Give me blood and I will give you freedom' and 'Jai Hind'",
+      "Formed the Rani of Jhansi Regiment, one of the first all-female combat units of modern warfare",
+      "On 14 April 1944, INA Colonel Shaukat Malik hoisted the Indian National Flag on mainland soil at Moirang, Manipur"
+    ]
+  },
+  {
+    "id": "modern-15",
+    "title": "Integration of Princely States",
+    "date": "1947–1950",
+    "year": 1947,
+    "description": "The diplomatic and political unification of over 565 autonomous princely kingdoms into a cohesive, united Indian Republic.",
+    "image": "assets/Modern India.png",
+    "wikiTitle": "Political_integration_of_India",
+    "capital": "States Ministry, North Block (New Delhi)",
+    "region": "Pan-India",
+    "lat": 28.6145,
+    "lng": 77.2088,
+    "datasetSource": "National Archives of India (Instruments of Accession) & Sardar Patel Memorial Trust",
+    "keyFacts": [
+      "Led by India's first Deputy Prime Minister and Home Minister Sardar Vallabhbhai Patel with Secretary V. P. Menon",
+      "Skillfully negotiated Instruments of Accession across diverse territories like Junagadh, Hyderabad, and Kashmir",
+      "Unified a fragmented geopolitical subcontinent into the world's largest democratic republic without mass civil war"
+    ]
+  },
+  {
+    "id": "modern-16",
+    "title": "Operation Smiling Buddha (Pokhran-I)",
+    "date": "1974",
+    "year": 1975,
+    "description": "India's first successful peaceful nuclear test conducted underground in the Thar Desert of Rajasthan, establishing strategic scientific capability.",
+    "image": "assets/modern-lunar.jpg",
+    "wikiTitle": "Smiling_Buddha",
+    "capital": "Pokhran Test Range (Jaisalmer, Rajasthan)",
+    "region": "Thar Desert, Rajasthan",
+    "lat": 27.0911,
+    "lng": 71.7529,
+    "datasetSource": "Bhabha Atomic Research Centre (BARC) & Ministry of External Affairs Historic Records",
+    "keyFacts": [
+      "Conducted on Buddha Jayanti, 18 May 1974, giving rise to the code phrase 'The Buddha has smiled'",
+      "Developed domestically under the guidance of Dr. Homi Sethna, Dr. Raja Ramanna, and premier BARC scientists",
+      "Made India the first non-P5 sovereign nation to demonstrate independent nuclear capability"
+    ]
+  }
+]

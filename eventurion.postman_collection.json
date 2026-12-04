@@ -1,0 +1,593 @@
+{
+  "info": {
+    "_postman_id": "eventurion-api-collection-v3",
+    "name": "Eventurion API Collection",
+    "description": "Comprehensive Postman test collection for Eventurion — an interactive Indian History Atlas Express API.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "1. Era & Search APIs",
+      "item": [
+        {
+          "name": "GET All Ancient Events",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/ancient",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "ancient"]
+            }
+          }
+        },
+        {
+          "name": "GET Single Ancient Event by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/ancient/ancient-1",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "ancient", "ancient-1"]
+            }
+          }
+        },
+        {
+          "name": "GET All Medieval Events",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/medieval",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "medieval"]
+            }
+          }
+        },
+        {
+          "name": "GET Medieval Events Filtered by Dynasty",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/medieval?dynasty=Chola",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "medieval"],
+              "query": [
+                {
+                  "key": "dynasty",
+                  "value": "Chola"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET Single Medieval Event by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/medieval/medieval-1",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "medieval", "medieval-1"]
+            }
+          }
+        },
+        {
+          "name": "GET All Modern Events",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/modern",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "modern"]
+            }
+          }
+        },
+        {
+          "name": "GET Modern Events Filtered by Year",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/modern?year=1947",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "modern"],
+              "query": [
+                {
+                  "key": "year",
+                  "value": "1947"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET Single Event Across All Eras",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/events/ancient-4",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "events", "ancient-4"]
+            }
+          }
+        },
+        {
+          "name": "GET All Empires Geographical Map Dataset",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/map/empires",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "map", "empires"]
+            }
+          }
+        },
+        {
+          "name": "GET Empires Map Filtered by Era",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/map/empires?era=ancient",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "map", "empires"],
+              "query": [
+                {
+                  "key": "era",
+                  "value": "ancient"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET Global Search Query",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/search?q=Chola",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "search"],
+              "query": [
+                {
+                  "key": "q",
+                  "value": "Chola"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "2. Ancient Study Notes CRUD",
+      "item": [
+        {
+          "name": "GET Notes for an Event",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/ancient/notes?eventId=ancient-1",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "ancient", "notes"],
+              "query": [
+                {
+                  "key": "eventId",
+                  "value": "ancient-1"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST Create Study Note",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"eventId\": \"ancient-1\",\n  \"text\": \"The Indus Valley Civilization demonstrated advanced urban drainage and grid-based brick planning.\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/ancient/notes",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "ancient", "notes"]
+            }
+          }
+        },
+        {
+          "name": "PUT Update Study Note",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"text\": \"Updated revision: Harappan weights and standardized seals evidence extensive Bronze Age trade networks.\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/ancient/notes/NOTE_ID_HERE",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "ancient", "notes", "NOTE_ID_HERE"]
+            }
+          }
+        },
+        {
+          "name": "DELETE Study Note",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/ancient/notes/NOTE_ID_HERE",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "ancient", "notes", "NOTE_ID_HERE"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "3. Medieval Comments CRUD",
+      "item": [
+        {
+          "name": "GET Comments for an Event",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/medieval/comments?eventId=medieval-1",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "medieval", "comments"],
+              "query": [
+                {
+                  "key": "eventId",
+                  "value": "medieval-1"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST Create Comment",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"eventId\": \"medieval-1\",\n  \"name\": \"Rohan Mehta\",\n  \"text\": \"Rajendra Chola's naval expedition across Southeast Asia was truly monumental for maritime history!\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/medieval/comments",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "medieval", "comments"]
+            }
+          }
+        },
+        {
+          "name": "PATCH Like Comment (+1)",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/medieval/comments/COMMENT_ID_HERE/like",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "medieval", "comments", "COMMENT_ID_HERE", "like"]
+            }
+          }
+        },
+        {
+          "name": "PUT Update Comment",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"text\": \"Updated text: Rajendra Chola built Gangaikonda Cholapuram to commemorate the glorious victory.\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/medieval/comments/COMMENT_ID_HERE",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "medieval", "comments", "COMMENT_ID_HERE"]
+            }
+          }
+        },
+        {
+          "name": "DELETE Comment",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/medieval/comments/COMMENT_ID_HERE",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "medieval", "comments", "COMMENT_ID_HERE"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "4. Modern Quiz & Leaderboard",
+      "item": [
+        {
+          "name": "GET Quiz Questions",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/modern/quiz",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "modern", "quiz"]
+            }
+          }
+        },
+        {
+          "name": "POST Create Quiz Question",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"question\": \"In which year did the historic Dandi Salt March begin?\",\n  \"options\": [\"1920\", \"1930\", \"1942\", \"1947\"],\n  \"answer\": 1\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/modern/quiz",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "modern", "quiz"]
+            }
+          }
+        },
+        {
+          "name": "POST Submit Quiz Score",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Ananya Sharma\",\n  \"score\": 100\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/modern/scores",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "modern", "scores"]
+            }
+          }
+        },
+        {
+          "name": "GET Top 10 Leaderboard Scores",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/modern/scores/top",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "modern", "scores", "top"]
+            }
+          }
+        },
+        {
+          "name": "GET World Bank Population Proxy",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/modern/stats/population",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "modern", "stats", "population"]
+            }
+          }
+        },
+        {
+          "name": "GET World Bank Literacy Proxy",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/modern/stats/literacy",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "modern", "stats", "literacy"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "5. Feedback & Suggestions",
+      "item": [
+        {
+          "name": "GET 5 Most Recent Feedback (No Email)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/feedback",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "feedback"]
+            }
+          }
+        },
+        {
+          "name": "POST Submit Visitor Feedback",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Kavita Rao\",\n  \"email\": \"kavita.rao@example.com\",\n  \"rating\": 5,\n  \"message\": \"The interactive timelines and Leaflet maps make learning Indian history intuitive and enjoyable!\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/feedback",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "feedback"]
+            }
+          }
+        },
+        {
+          "name": "POST Submit Historical Suggestion",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Vikramaditya Sengupta\",\n  \"email\": \"vikram@example.com\",\n  \"era\": \"Medieval\",\n  \"title\": \"Kakatiya Dynasty Architecture\",\n  \"date\": \"c. 1163–1323 CE\",\n  \"details\": \"Please consider highlighting the Ramappa Temple, a UNESCO World Heritage site known for floating bricks and intricate stone carvings.\",\n  \"source\": \"UNESCO World Heritage Centre Reference #1570\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/suggestions",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "suggestions"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "6. Administrator Moderation",
+      "item": [
+        {
+          "name": "GET All Feedback (Admin)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/admin/feedback",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "admin", "feedback"]
+            }
+          }
+        },
+        {
+          "name": "PATCH Moderate Feedback Status",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"status\": \"approved\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/admin/feedback/FEEDBACK_ID_HERE",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "admin", "feedback", "FEEDBACK_ID_HERE"]
+            }
+          }
+        },
+        {
+          "name": "DELETE Feedback Submission",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/admin/feedback/FEEDBACK_ID_HERE",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "admin", "feedback", "FEEDBACK_ID_HERE"]
+            }
+          }
+        },
+        {
+          "name": "GET All Suggestions (Admin)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/admin/suggestions",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "admin", "suggestions"]
+            }
+          }
+        },
+        {
+          "name": "PATCH Moderate Suggestion Status",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"status\": \"approved\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/admin/suggestions/SUGGESTION_ID_HERE",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "admin", "suggestions", "SUGGESTION_ID_HERE"]
+            }
+          }
+        },
+        {
+          "name": "DELETE Suggestion Submission",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/admin/suggestions/SUGGESTION_ID_HERE",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "admin", "suggestions", "SUGGESTION_ID_HERE"]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

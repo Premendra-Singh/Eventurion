@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Eventurion — Historical Detail</title>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="forms.css">
+  <!-- Leaflet CSS & JS CDN for Interactive OpenStreetMap -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+</head>
+<body>
+  <main class="form-page">
+    <nav class="form-nav">
+      <a class="brand" href="index.html">EVENTURION</a>
+      <a href="index.html">Home</a>
+      <a href="ancient.html">Ancient India</a>
+      <a href="medieval.html">Medieval India</a>
+      <a href="modern.html">Modern India</a>
+      <a href="feedback.html">Feedback</a>
+    </nav>
+
+    <div id="detail-status" class="detail-status-banner" hidden></div>
+
+    <header class="form-heading" id="detail-header">
+      <div class="eyebrow" id="detail-era">HISTORICAL ATLAS</div>
+      <h1 id="detail-title">Loading entry…</h1>
+      <p class="date" id="detail-date"></p>
+    </header>
+
+    <section class="detail-content" id="detail-main">
+      <div class="detail-copy">
+        <p id="detail-description"></p>
+
+        <div id="detail-facts-box" class="detail-facts" hidden>
+          <h3>Key Historical Facts</h3>
+          <ul id="detail-facts-list"></ul>
+        </div>
+
+        <!-- External API: Wikipedia Overview -->
+        <div id="detail-wiki-box" class="detail-wiki" hidden>
+          <h3>Wikipedia Encyclopedic Overview</h3>
+          <p id="detail-wiki-extract"></p>
+          <a id="detail-wiki-link" class="button" target="_blank" rel="noopener">Read more on Wikipedia →</a>
+        </div>
+
+        <div class="detail-actions">
+          <a id="detail-back-link" class="button gold" href="index.html">← Back to Era</a>
+          <a class="button" href="feedback.html">Suggest a correction</a>
+        </div>
+      </div>
+      <img id="detail-image" alt="Historical event image" hidden>
+    </section>
+
+    <!-- External API: Interactive Leaflet Map & Nominatim Place Search -->
+    <section id="detail-map-box" class="detail-map-box" hidden>
+      <h3>Historical Geographic Location</h3>
+      <div class="map-meta-info" id="map-meta-info" style="display:flex; gap:16px; margin: 8px 0 14px; font-size: 13px; color: #d7d3c9; flex-wrap: wrap;">
+        <div><strong>Capital / Center:</strong> <span id="map-capital-val">—</span></div>
+        <div><strong>Region:</strong> <span id="map-region-val">—</span></div>
+        <div><strong>Coordinates:</strong> <span id="map-coords-val">—</span></div>
+        <div style="color: #ffd000;"><strong>Dataset Source:</strong> <span id="map-dataset-val">—</span></div>
+      </div>
+      <div class="map-search-bar">
+        <input type="search" id="map-search-input" placeholder="Search a place (e.g. Hampi, Delhi, Thanjavur)..." aria-label="Search place on map">
+        <button type="button" id="map-search-btn" class="button">Search a place</button>
+      </div>
+      <p id="map-search-status" class="map-search-status" hidden></p>
+      <div id="detail-map" style="height: 320px; width: 100%; border-radius: 6px; margin-top: 14px;"></div>
+    </section>
+
+    <!-- Stage 6: Ancient India Study Notes CRUD Panel -->
+    <section id="detail-notes-panel" class="crud-panel" hidden>
+      <h3>Student Study Notes</h3>
+      <p class="panel-sub">Personal study notes stored in MongoDB (/api/ancient/notes). Add, edit, or delete revision points for this civilization.</p>
+      <form id="note-form" class="crud-form">
+        <div class="field">
+          <label for="note-text-input">Add your study note (3–500 characters) *</label>
+          <textarea id="note-text-input" required minlength="3" maxlength="500" placeholder="Type key facts or revision reminders…"></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Save Study Note</button>
+        <p id="note-form-status" class="form-status"></p>
+      </form>
+      <div id="notes-list" class="crud-list"></div>
+    </section>
+
+    <!-- Stage 6: Medieval India Discussion Comments CRUD + Likes Panel -->
+    <section id="detail-comments-panel" class="crud-panel" hidden>
+      <h3>Historical Discussion &amp; Perspectives</h3>
+      <p class="panel-sub">Community perspectives and debate stored in MongoDB (/api/medieval/comments). Post insights, give likes, or edit your contributions.</p>
+      <form id="comment-form" class="crud-form">
+        <div class="field">
+          <label for="comment-name-input">Your name (2–60 characters) *</label>
+          <input id="comment-name-input" required minlength="2" maxlength="60" placeholder="e.g. Ananya Rao">
+        </div>
+        <div class="field">
+          <label for="comment-text-input">Your historical observation or comment (3–500 characters) *</label>
+          <textarea id="comment-text-input" required minlength="3" maxlength="500" placeholder="Share your perspective on this medieval empire…"></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Post Comment</button>
+        <p id="comment-form-status" class="form-status"></p>
+      </form>
+      <div id="comments-list" class="crud-list"></div>
+    </section>
+
+    <nav class="detail-nav-bar" id="detail-nav-bar" aria-label="Era chronological navigation">
+      <a id="detail-prev" class="button" href="#" hidden>← Previous event</a>
+      <a id="detail-next" class="button" href="#" hidden>Next event →</a>
+    </nav>
+  </main>
+  <script src="detail.js" defer></script>
+</body>
+</html>

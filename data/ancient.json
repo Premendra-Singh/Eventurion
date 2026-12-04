@@ -1,0 +1,254 @@
+[
+  {
+    "id": "ancient-1",
+    "title": "Indus Valley Civilisation",
+    "date": "c. 2600–1900 BCE",
+    "description": "One of the world's earliest urban civilizations, known for advanced city planning, drainage systems and craft production.",
+    "image": "assets/ancient-indus.jpg",
+    "wikiTitle": "Indus_Valley_Civilisation",
+    "capital": "Mohenjo-daro & Harappa",
+    "region": "Indus River Basin & Western India",
+    "lat": 27.3292,
+    "lng": 68.1388,
+    "datasetSource": "Archaeological Survey of India (ASI) & UNESCO World Heritage Centre",
+    "keyFacts": [
+      "Famous for sophisticated brick cities like Harappa and Mohenjo-daro",
+      "Pioneered standardized weights and baked-brick drainage networks",
+      "Extensive maritime trade links with Mesopotamia and the Persian Gulf"
+    ]
+  },
+  {
+    "id": "ancient-2",
+    "title": "16 Mahajanapadas",
+    "date": "c. 600–345 BCE",
+    "description": "Sixteen major kingdoms and republics that shaped the political landscape of early historic India.",
+    "image": "assets/ancient-mahajanapadas.jpg",
+    "wikiTitle": "Mahajanapadas",
+    "capital": "Rajgir (Magadha) / Ujjain (Avanti)",
+    "region": "Indo-Gangetic Plain",
+    "lat": 25.0315,
+    "lng": 85.4214,
+    "datasetSource": "Survey of India Historical Gazetteer & Ancient Buddhist Pali Canon Records",
+    "keyFacts": [
+      "Marked the transition to second urbanisation in the Gangetic plains",
+      "Included monarchies like Magadha and oligarchic republics like Vajji",
+      "Era of intellectual ferment witnessing the rise of Buddhism and Jainism"
+    ]
+  },
+  {
+    "id": "ancient-3",
+    "title": "Nanda Empire",
+    "date": "c. 345–322 BCE",
+    "description": "Ruled Magadha before the Mauryas, known for their wealth, powerful army and vast territorial control.",
+    "image": "assets/Rectangle 51.png",
+    "wikiTitle": "Nanda_Empire",
+    "capital": "Pataliputra (Patna)",
+    "region": "Magadha & Northern India",
+    "lat": 25.6127,
+    "lng": 85.1589,
+    "datasetSource": "Imperial Gazetteer of India & Epigraphical Society of India",
+    "keyFacts": [
+      "First empire-builders of Northern India with capital at Pataliputra",
+      "Maintained an immense standing army of 200,000 infantry and 20,000 cavalry",
+      "Accumulated legendary imperial wealth recorded in ancient Sanskrit and Greco-Roman texts"
+    ]
+  },
+  {
+    "id": "ancient-4",
+    "title": "Maurya Empire",
+    "date": "c. 322–185 BCE",
+    "description": "One of the largest empires in ancient India, it unified much of the subcontinent under centralized rule.",
+    "image": "assets/ancient-maurya.jpg",
+    "wikiTitle": "Maurya_Empire",
+    "capital": "Pataliputra",
+    "region": "Subcontinental Pan-India",
+    "lat": 25.6093,
+    "lng": 85.1235,
+    "datasetSource": "Archaeological Survey of India (ASI) Ashokan Edicts Registry",
+    "keyFacts": [
+      "Founded by Chandragupta Maurya with guidance from Chanakya",
+      "Reached peak territorial expansion under Emperor Ashoka",
+      "Promoted Dhamma, public welfare edicts on stone pillars, and global Buddhist missions"
+    ]
+  },
+  {
+    "id": "ancient-5",
+    "title": "Shunga Dynasty",
+    "date": "c. 185–73 BCE",
+    "description": "Succeeded the Mauryas in northern India and played a key role in the cultural and political transition of the time.",
+    "image": "assets/Rectangle 56.png",
+    "wikiTitle": "Shunga_Empire",
+    "capital": "Vidisha & Pataliputra",
+    "region": "Central India & Gangetic Valley",
+    "lat": 23.5244,
+    "lng": 77.8172,
+    "datasetSource": "Archaeological Survey of India (ASI) Central Circle",
+    "keyFacts": [
+      "Founded by Pushyamitra Shunga after the fall of the Mauryas",
+      "Substantial patronage of Buddhist monument renovations including Sanchi railings and gateways",
+      "Heliodorus Pillar at Vidisha erected during late Shunga rule, showing diplomatic ties with Indo-Greeks"
+    ]
+  },
+  {
+    "id": "ancient-6",
+    "title": "Satavahana Dynasty",
+    "date": "c. 1st Century BCE – 3rd Century CE",
+    "description": "A major power in the Deccan, known for trade, cultural development and connecting northern and southern India.",
+    "image": "assets/Rectangle 67.png",
+    "wikiTitle": "Satavahana_dynasty",
+    "capital": "Pratishthana (Paithan) & Amaravati",
+    "region": "Deccan Plateau & Andhra Coast",
+    "lat": 19.4795,
+    "lng": 75.3854,
+    "datasetSource": "Archaeological Survey of India (ASI) Epigraphy Branch, Southern Circle",
+    "keyFacts": [
+      "Bridged the trade routes between northern Gangetic plains and southern peninsular ports",
+      "Issued unique bilingual coins and patronized Prakrit literature like the Gaha Sattasai",
+      "Celebrated for rock-cut Buddhist chaityas at Karla, Nashik, and the Great Stupa of Amaravati"
+    ]
+  },
+  {
+    "id": "ancient-7",
+    "title": "Kushan Empire",
+    "date": "c. 30–375 CE",
+    "description": "A powerful empire that controlled parts of Central Asia, Afghanistan and northern India, pivotal in Silk Road commerce and art.",
+    "image": "assets/Rectangle 64.png",
+    "wikiTitle": "Kushan_Empire",
+    "capital": "Purushapura (Peshawar) & Mathura",
+    "region": "Northwest India & Central Asia",
+    "lat": 27.4924,
+    "lng": 77.6737,
+    "datasetSource": "Survey of India Historical Records & Mathura Museum Inscriptions",
+    "keyFacts": [
+      "Reigned over peak Silk Road transcontinental trade connecting Rome, India, and Han China",
+      "Emperor Kanishka convened the Fourth Buddhist Council in Kashmir",
+      "Synthesized the distinctive Gandhara and Mathura schools of Buddhist sculpture"
+    ]
+  },
+  {
+    "id": "ancient-8",
+    "title": "Gupta Empire",
+    "date": "c. 319–550 CE",
+    "description": "The Classical Golden Age of Indian history, marked by groundbreaking scientific discoveries, Sanskrit literature, and artistic triumphs.",
+    "image": "assets/Rectangle 65.png",
+    "wikiTitle": "Gupta_Empire",
+    "capital": "Pataliputra & Ujjain",
+    "region": "Northern & Central India",
+    "lat": 23.1765,
+    "lng": 75.7885,
+    "datasetSource": "Archaeological Survey of India (ASI) & Allahabad Stone Pillar Inscription",
+    "keyFacts": [
+      "Produced mathematical and astronomical breakthroughs by Aryabhata and Varahamihira",
+      "Flourishing of classical Sanskrit drama and poetry by Kalidasa",
+      "Pioneering iron metallurgy epitomized by the corrosion-free Iron Pillar of Delhi"
+    ]
+  },
+  {
+    "id": "ancient-9",
+    "title": "Harshavardhana",
+    "date": "c. 606–647 CE",
+    "description": "Prominent northern Indian emperor who unified regional realms, patronized Nalanda University, and convened the Kannauj religious assembly.",
+    "image": "assets/Rectangle 66.png",
+    "wikiTitle": "Harsha",
+    "capital": "Kannauj (Kanyakubja)",
+    "region": "Northern India & Gangetic Plain",
+    "lat": 27.0553,
+    "lng": 79.9142,
+    "datasetSource": "Survey of India Historical Records & Xuanzang's Travelogues (ASI Gazette)",
+    "keyFacts": [
+      "Shifted imperial capital to Kannauj, which became the prime urban prize of North India",
+      "Authored three acclaimed Sanskrit plays: Ratnavali, Priyadarsika, and Nagananda",
+      "Extensively documented by Chinese pilgrim-scholar Xuanzang who attended the Kanauj grand convocation"
+    ]
+  },
+  {
+    "id": "ancient-10",
+    "title": "Kalinga Kingdom under Kharavela",
+    "date": "c. 1st Century BCE",
+    "description": "A powerful maritime empire on the eastern coast of India known for military conquests, trade with Southeast Asia, and cave architecture.",
+    "image": "assets/ancient-stupa.jpg",
+    "wikiTitle": "Kharavela",
+    "capital": "Kalinganagara (Sisupalgarh)",
+    "region": "Coastal Odisha & Bay of Bengal",
+    "lat": 20.2589,
+    "lng": 85.7865,
+    "datasetSource": "Archaeological Survey of India (ASI) Bhubaneswar Circle & Hathigumpha Inscription",
+    "keyFacts": [
+      "King Kharavela recorded his 13-year reign in the famous Hathigumpha inscription on Udayagiri Hills",
+      "Revived the political power and cultural prominence of Kalinga after the Mauryas",
+      "Maintained prosperous maritime trade networks with Sri Lanka, Burma, and Java"
+    ]
+  },
+  {
+    "id": "ancient-11",
+    "title": "Indo-Greek Kingdom",
+    "date": "c. 180 BCE – 10 CE",
+    "description": "A hybrid civilization in northwestern India blending Hellenistic Greek culture, philosophies, and coin standards with Indian traditions.",
+    "image": "assets/ancient-indus.jpg",
+    "wikiTitle": "Indo-Greek_Kingdom",
+    "capital": "Sagala (Sialkot) & Taxila",
+    "region": "Punjab, Gandhara & Indus Valley",
+    "lat": 33.7463,
+    "lng": 72.8258,
+    "datasetSource": "Taxila Archaeological Excavations & Imperial Gazetteer of India",
+    "keyFacts": [
+      "Ruled by over thirty Greek kings who issued exquisite bilingual silver and bronze coins",
+      "King Menander I (Milinda) engaged in profound philosophical dialogues compiled in the Milinda Panha",
+      "Fostered the Greco-Buddhist artistic traditions that influenced South Asian sculpture"
+    ]
+  },
+  {
+    "id": "ancient-12",
+    "title": "Vakataka Dynasty & Ajanta Caves",
+    "date": "c. 250–500 CE",
+    "description": "A major Deccan kingdom that ruled contemporary to the Guptas, renowned for patronizing the peerless painted rock-cut caves of Ajanta.",
+    "image": "assets/Rectangle 65.png",
+    "wikiTitle": "Vakataka_dynasty",
+    "capital": "Vatsagulma (Washim) & Pravarapura",
+    "region": "Vidarbha & Western Deccan",
+    "lat": 20.5519,
+    "lng": 75.7033,
+    "datasetSource": "Archaeological Survey of India (ASI) Aurangabad Circle & UNESCO World Heritage",
+    "keyFacts": [
+      "Maintained matrimonial alliances with the Guptas; Prabhavatigupta served as regent",
+      "Emperor Harishena commissioned the sublime second phase of painted rock-cut shrines at Ajanta",
+      "Formed an essential architectural bridge between ancient Vedic traditions and classical Deccan rock architecture"
+    ]
+  },
+  {
+    "id": "ancient-13",
+    "title": "Pallava Dynasty of Kanchipuram",
+    "date": "c. 275–897 CE",
+    "description": "Pioneered monumental rock-cut and structural stone architecture in southern India, creating the world-renowned monuments at Mamallapuram.",
+    "image": "assets/Rectangle 67.png",
+    "wikiTitle": "Pallava_dynasty",
+    "capital": "Kanchipuram & Mamallapuram",
+    "region": "Tondaimandalam (Tamil Nadu)",
+    "lat": 12.8342,
+    "lng": 79.7036,
+    "datasetSource": "Archaeological Survey of India (ASI) Chennai Circle & UNESCO World Heritage Records",
+    "keyFacts": [
+      "King Mahendravarman I initiated monolithic rock-cut cave temples in Tamil Nadu",
+      "Narasimhavarman I defeated the Western Chalukya king Pulakeshin II at Vatapi",
+      "Built the Shore Temple and monolithic Five Rathas at Mamallapuram, shaping Dravidian architecture"
+    ]
+  },
+  {
+    "id": "ancient-14",
+    "title": "Early Western Chalukyas of Badami",
+    "date": "c. 543–753 CE",
+    "description": "Commanded the Deccan plateau from Badami, bridging northern and southern architectural idioms in the cave temples of Aihole and Pattadakal.",
+    "image": "assets/Rectangle 66.png",
+    "wikiTitle": "Chalukya_dynasty",
+    "capital": "Vatapi (Badami)",
+    "region": "Karnataka & Western Deccan",
+    "lat": 15.9189,
+    "lng": 75.6766,
+    "datasetSource": "Archaeological Survey of India (ASI) Dharwad Circle & UNESCO Pattadakal Inventory",
+    "keyFacts": [
+      "Founded by Pulakeshin I, with the empire reaching zenith under Pulakeshin II",
+      "Halted Emperor Harshavardhana's southward conquest along the banks of the Narmada River",
+      "Constructed the legendary cradle of temple architecture at Aihole, Badami, and Pattadakal"
+    ]
+  }
+]
