@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Eventurion — Explore India Through Time</title>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="landing.css">
+  <!-- External API: Leaflet Map CDN -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+</head>
+<body>
+  <main class="page landing-page">
+    <header class="landing-hero">
+      <nav class="landing-nav">
+        <a class="brand" href="index.html">EVENTURION</a>
+        <div class="nav-search-wrapper">
+          <input type="search" id="nav-search-input" placeholder="Search events across eras…" autocomplete="off" aria-label="Search events">
+          <div id="nav-search-results" class="nav-search-dropdown" hidden></div>
+        </div>
+        <div class="navlinks">
+          <a href="#about">ABOUT</a>
+          <a href="#eras">ATLAS</a>
+          <a href="#featured-section">FEATURED</a>
+          <a href="#empires-map-section">EMPIRES MAP</a>
+          <a href="feedback.html">FEEDBACK</a>
+          <a href="admin.html">ADMIN</a>
+        </div>
+      </nav>
+      <div class="hero-center">
+        <h1>EXPLORE INDIA THROUGH TIME</h1>
+        <div class="script">Journey through civilizations, empires, and historical events.</div>
+        <div class="hero-actions">
+          <a class="hero-cta" href="#eras" aria-label="Explore the eras">EXPLORE</a>
+          <button class="hero-random-btn" id="random-event-btn" type="button">🎲 RANDOM EVENT</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="intro" id="about">
+      <div class="intro-copy">
+        <h2>HISTORY IS MORE THAN DATES.</h2>
+        <p>History is a living story of people, civilizations, ideas, conflicts, and cultures that shaped the world we know today. Eventurion transforms that story into an interactive journey through time, allowing you to explore how empires rose and fell, how borders changed, how cities evolved, and how major events reshaped entire regions.</p>
+        <p>Instead of simply reading about the past, discover it spatially and chronologically. Move through centuries, explore ancient civilizations across Asia, uncover forgotten events, and see how different societies existed and interacted at the same moment in history.</p>
+      </div>
+      <img class="wheel" src="assets/landing-wheel.jpg" alt="Ancient Indian stone wheel">
+    </section>
+
+    <!-- Featured Historical Event Spotlight -->
+    <section class="featured-section" id="featured-section">
+      <div class="featured-head">
+        <div>
+          <div class="eyebrow">• HISTORICAL SPOTLIGHT</div>
+          <h2>Featured Historical Event</h2>
+        </div>
+        <button class="featured-shuffle-btn" id="featured-shuffle-btn" type="button">↻ Show Another Event</button>
+      </div>
+      <div class="featured-card" id="featured-card">
+        <div class="featured-img-wrap">
+          <img id="featured-img" src="assets/landing-ancient.jpg" alt="Featured event image">
+        </div>
+        <div class="featured-body">
+          <div class="featured-badges">
+            <span class="featured-era-badge" id="featured-era">ANCIENT</span>
+            <span class="featured-date" id="featured-date">c. 2500 BCE</span>
+          </div>
+          <h3 class="featured-title" id="featured-title">Loading Spotlight…</h3>
+          <p class="featured-desc" id="featured-desc">Please wait while we highlight an event from the civilizational atlas.</p>
+          <div class="featured-actions">
+            <a class="button gold" id="featured-link" href="detail.html">Explore Story &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="eras" id="eras">
+      <div class="era-head">
+        <span>• CIVILIZATIONAL CONTINUUM</span>
+        <span>HISTORICAL TIMELINE OF INDIA</span>
+      </div>
+      <div class="era-grid">
+        <a class="era-card" href="ancient.html">
+          <div class="epoch">EPOCH I</div>
+          <h3>Ancient<br>India</h3>
+          <div class="era-count" id="ancient-count">Loading events…</div>
+          <div class="photo-frame"><img src="assets/landing-ancient.jpg" alt="Ellora cave temple, Ancient India"></div>
+          <div class="era-meta"><span>c. 2500 BCE – 800 CE</span><span class="gold">CLASSICAL ERA</span></div>
+          <p>Monolithic stone mastery, sacred Vedic geometries, and grand toranas epitomizing Konark, Kailasa, and Sanchi.</p>
+          <span class="open-link">Explore Ancient India →</span>
+        </a>
+        <a class="era-card" href="medieval.html">
+          <div class="epoch">EPOCH II</div>
+          <h3>Medieval<br>India</h3>
+          <div class="era-count" id="medieval-count">Loading events…</div>
+          <div class="photo-frame"><img src="assets/landing-medieval.jpg" alt="Vijayanagara ruins, Medieval India"></div>
+          <div class="era-meta"><span>c. 800 – 1750 CE</span><span class="gold">IMPERIAL ERA</span></div>
+          <p>Impenetrable sandstone ramparts, regal Indo-Saracenic vaulted archways, and magnificent Dravidian stone craftsmanship.</p>
+          <span class="open-link">Explore Medieval India →</span>
+        </a>
+        <a class="era-card" href="modern.html">
+          <div class="epoch">EPOCH III</div>
+          <h3>Modern<br>India</h3>
+          <div class="era-count" id="modern-count">Loading events…</div>
+          <div class="photo-frame"><img src="assets/landing-modern.jpg" alt="Indian independence movement, Modern India"></div>
+          <div class="era-meta"><span>1857 –</span><span class="gold">SOVEREIGNTY &amp; INNOVATION</span></div>
+          <p>From the crucible of nationwide freedom movements to pioneering space, computing infrastructure, and world-class metropolises.</p>
+          <span class="open-link">Explore Modern India →</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Geographic Civilizational Atlas Map & Dataset Section -->
+    <section class="map-atlas-section" id="empires-map-section">
+      <div class="map-atlas-header">
+        <div class="eyebrow">• GEOGRAPHIC CIVILIZATIONAL ATLAS</div>
+        <h2>Interactive Map of Indian Empires &amp; Epicenters</h2>
+        <p class="map-atlas-subtitle">
+          Explore the historical capitals, seats of imperial power, and significant civilizational sites across the Indian subcontinent. Click any marker to view historical dates, capital details, and provenance records.
+        </p>
+        <div class="dataset-provenance-banner">
+          <span class="badge">DATASET PROVENANCE</span>
+          <span>Coordinates, historical capitals, and territorial regions compiled from the <strong>Archaeological Survey of India (ASI)</strong>, <strong>Survey of India Historical Records</strong>, <strong>Imperial Gazetteer of India</strong>, and <strong>UNESCO World Heritage Centre</strong> documentation.</span>
+        </div>
+      </div>
+
+      <!-- Map Controls: Epoch filters & Search -->
+      <div class="map-controls">
+        <div class="map-filter-group">
+          <span>Filter Era:</span>
+          <button class="map-filter-btn active" data-map-era="all" type="button">All Empires (<span id="map-count-all">0</span>)</button>
+          <button class="map-filter-btn" data-map-era="ancient" type="button">Ancient (<span id="map-count-ancient">0</span>)</button>
+          <button class="map-filter-btn" data-map-era="medieval" type="button">Medieval (<span id="map-count-medieval">0</span>)</button>
+          <button class="map-filter-btn" data-map-era="modern" type="button">Modern (<span id="map-count-modern">0</span>)</button>
+        </div>
+        <div class="map-search-group">
+          <input type="search" id="map-empire-search" placeholder="Search empire, capital, or dynasty…" aria-label="Filter empires on map">
+        </div>
+      </div>
+
+      <!-- Interactive Leaflet Map Container -->
+      <div class="map-canvas-wrapper">
+        <div id="empires-leaflet-map" style="height: 520px; width: 100%; min-height: 520px; background: #070b0e;"></div>
+      </div>
+
+      <!-- Historical Geographic Dataset Explorer Table -->
+      <div class="map-dataset-explorer">
+        <div class="explorer-head">
+          <h3>Historical Geographic Dataset Explorer</h3>
+          <span id="explorer-count" class="badge">Showing all empires</span>
+        </div>
+        <div class="explorer-table-wrap">
+          <table class="explorer-table">
+            <thead>
+              <tr>
+                <th>Empire / Realm</th>
+                <th>Era</th>
+                <th>Historical Capital</th>
+                <th>Coordinates</th>
+                <th>Territorial Region</th>
+                <th>Primary Dataset Source</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="empires-table-body">
+              <tr><td colspan="7">Loading geographic empire dataset…</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="stories">
+      <h2>ABOUT THE WEBSITE</h2>
+      <div class="about-copy">Indian Empires is an interactive educational website designed to help users explore the rich history of India and its major empires. The website presents historical information in a simple, chronological, and visually engaging way.<br><br>Users can explore different empires and learn about their rulers, major events, achievements, culture, and historical significance. Each empire is also accompanied by a historical map that shows its approximate territorial extent, helping users understand how kingdoms and empires expanded and changed over time.<br><br>The website aims to make learning Indian history more accessible, interactive, and interesting by bringing historical information, timelines, rulers, and maps together on a single platform.</div>
+    </section>
+
+    <footer class="footer">
+      <div>Made by:</div>
+      <div class="names">BhArt Yadav · Sakshi · Premendra Singh · Manan Sharma · Lakshit</div>
+    </footer>
+  </main>
+  <script src="index.js" defer></script>
+</body>
+</html>

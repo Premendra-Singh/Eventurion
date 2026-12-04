@@ -1,0 +1,162 @@
+================================================================================
+EVENTURION — 3-MINUTE VIVA PRESENTATION & DEMO SCRIPT
+Student Oral Examination Guide
+================================================================================
+
+Total Time: ~3 minutes
+Target Audience: Course Instructor / Viva Examiner
+
+Preparation Before You Begin:
+1. Ensure your terminal has the server running: `npm start`
+2. Open your browser to `http://localhost:3000`
+3. Have a second tab open to `http://localhost:3000/admin.html`
+
+
+--------------------------------------------------------------------------------
+PART 1: INTRODUCTION & ARCHITECTURE (0:00 – 0:35)
+--------------------------------------------------------------------------------
+[SCREEN ACTION]
+Stay on the homepage (index.html). Point your mouse to the header and navbar.
+
+[WHAT TO SAY]
+"Good morning, professors. Today I am presenting Eventurion, an interactive 
+historical atlas of India spanning Ancient, Medieval, and Modern history.
+
+Our primary architectural goal was to build a clean, lightweight full-stack 
+application using Express.js on the backend and pure vanilla HTML, CSS, and 
+JavaScript on the client side, without relying on frontend frameworks like 
+React or build tools.
+
+On the server, we created modular Express routers under `/routes` and connected 
+to MongoDB using Mongoose. To ensure the application is completely robust during 
+evaluations, our backend includes a graceful fallback: if MongoDB is ever offline, 
+it seamlessly operates from local JSON files without throwing 500 errors.
+
+Furthermore, we adhered strictly to DOM security best practices: all user inputs, 
+notes, and comments are injected using `document.createElement()` and `textContent` 
+to prevent Cross-Site Scripting (XSS)."
+
+[VIVA TIP]
+If asked: "Where are secrets stored?"
+Answer: "Strictly in `.env` (`PORT` and `MONGODB_URI`). We also provided a 
+`.env.example` file and added `.env` and `node_modules` to `.gitignore`."
+
+
+--------------------------------------------------------------------------------
+PART 2: LANDING PAGE, EMPIRES MAP & THE THREE ERAS (0:35 – 1:20)
+--------------------------------------------------------------------------------
+[SCREEN ACTION]
+1. Show the live era counters on the landing cards: 14 in Ancient, 14 in Medieval, 16 in Modern (44 total).
+2. Type "Chola" into the navbar search box; click the result to show instant cross-era search.
+3. Click "EMPIRES MAP" in the nav to jump to the Interactive Historical Empires Atlas Map.
+   - Click era filter buttons (Ancient, Medieval, Modern) to show dynamic marker filtering.
+   - Click an empire marker on the map to show its capital, coordinates, and dataset provenance badge.
+   - Click a row in the "Historical Geographic Dataset Explorer" table to smoothly pan the map to that site!
+4. Navigate to Ancient India (ancient.html). Hover over a card to show the Wikipedia summary.
+5. Navigate to Medieval India (medieval.html). Show chronological card ordering.
+6. Navigate to Modern India (modern.html). Scroll down to show the World Bank Chart.js graph. Move the timeline slider to highlight the year on the chart!
+
+[WHAT TO SAY]
+"Here on the landing page, you can see live event counters fetched dynamically from 
+our era endpoints: 14 in Ancient, 14 in Medieval, and 16 in Modern India—spanning 
+44 well-documented historical milestones. We also built a global search in the navbar 
+that queries `/api/search` across all eras, and a Random Event button for exploratory discovery.
+
+Next, notice our dedicated Interactive Empires Atlas Map powered by Leaflet. 
+It plots historical capitals and territorial seats of power across the subcontinent. 
+Users can filter by era, search specific kingdoms, and view exact geographic coordinates. 
+Importantly, our dataset provenance is documented directly on the interface: coordinates 
+and historical records are sourced from the Archaeological Survey of India (ASI), 
+the Survey of India, the Imperial Gazetteer, and UNESCO World Heritage records.
+
+Now, looking at the era pages:
+- In Ancient India, each card fetches a live summary from the Wikipedia REST API 
+  using the English Wikipedia title, with a direct 'Read more' link.
+- In Medieval India, we fixed the historical chronological order so the Rajputana 
+  Dynasties in 1100 CE correctly appear before the Vijayanagara Empire in 1336 CE.
+- In Modern India, we integrated the World Bank API via an Express proxy route to 
+  fetch India's population and adult literacy indicators. These are rendered onto 
+  a dual-axis line chart using Chart.js. When we scrub the timeline slider, the 
+  graph dynamically highlights the corresponding year on the chart."
+
+[VIVA TIP]
+If asked: "Where is the geographical empire data sourced from?"
+Answer: "From the Archaeological Survey of India (ASI) national monuments registry, 
+the Imperial Gazetteer of India, and UNESCO World Heritage records, served via 
+our `/api/map/empires` REST endpoint."
+
+
+--------------------------------------------------------------------------------
+PART 3: DETAIL PAGE & CRUD OPERATIONS (1:20 – 2:05)
+--------------------------------------------------------------------------------
+[SCREEN ACTION]
+1. Click 'View details' on any Medieval event (e.g., Vijayanagara or Delhi Sultanate).
+2. Show the Leaflet map with OpenStreetMap tiles and marker.
+3. Type a place in 'Search a place' (e.g. 'Hampi') and click 'Find Place'.
+4. Scroll to Comments. Add a new comment: Name: 'Aarav', Text: 'Fascinating architecture!'
+5. Click the 👍 Like button to increment the counter.
+6. Click 'Edit', change the text, click 'Save'. Then click 'Delete' to show the confirm prompt.
+7. Show Previous/Next navigation and the 'Back to Medieval India' anchor button.
+
+[WHAT TO SAY]
+"On the event detail page (`detail.html?id=...`), the page dynamically reads the 
+URL query parameter and fetches `/api/events/:id`. It renders the event's narrative, 
+key facts, previous and next era links, and an anchor link returning to the exact card 
+position on the era page.
+
+For Medieval events, we integrated Leaflet with OpenStreetMap tiles based on the 
+event's latitude and longitude coordinates. We also added an interactive place 
+search powered by the free Nominatim Geocoding API.
+
+Below the map, we implemented full MongoDB CRUD operations with Mongoose schemas:
+- In Ancient events, students can add, edit, and delete private Study Notes.
+- In Medieval events, visitors can post Comments, edit them with inline Save/Cancel, 
+  delete them, and click the Like button which calls a `PATCH /:id/like` endpoint."
+
+[VIVA TIP]
+If asked: "How does the Previous/Next navigation work?"
+Answer: "Our server returns the ordered era list or adjacent event IDs. The client 
+script checks if an adjacent event exists in that era and hides the button at the 
+ends of the epoch."
+
+
+--------------------------------------------------------------------------------
+PART 4: MODERN QUIZ & TOP 10 LEADERBOARD (2:05 – 2:40)
+--------------------------------------------------------------------------------
+[SCREEN ACTION]
+1. Go to modern.html and scroll down to the 'Modern India History Challenge' section.
+2. Answer a question, click 'Next Question', complete the quiz, and type your name to submit your score.
+3. Show the Top 10 Leaderboard updating immediately.
+4. Scroll to 'Question Bank Manager'. Click 'Add New Question' or edit an existing question.
+
+[WHAT TO SAY]
+"In Modern India, we built an interactive History Quiz Challenge:
+- It fetches multiple-choice questions from `/api/modern/quiz`.
+- After answering, users submit their name and score to `/api/modern/scores`.
+- The Top 10 Leaderboard updates dynamically from `/api/modern/scores/top`.
+- Instructors can also use the Question Bank Manager below to add new 4-option 
+  questions, edit existing ones with inline controls, or delete questions."
+
+
+--------------------------------------------------------------------------------
+PART 5: FEEDBACK, PRIVACY & ADMIN DASHBOARD (2:40 – 3:00)
+--------------------------------------------------------------------------------
+[SCREEN ACTION]
+1. Switch to the Feedback tab (`feedback.html`).
+2. Scroll to 'Recent Visitor Feedback' to show the 5 latest reviews with star ratings.
+3. Switch to the Admin Dashboard tab (`admin.html`).
+4. Show the summary statistics, switch between 'Website Feedback' and 'Historical Suggestions', filter by 'Pending', and click 'Approve'.
+
+[WHAT TO SAY]
+"Finally, in `feedback.html`, we have forms for general feedback and historical 
+corrections with live character counting. Below the forms, we fetch `/api/feedback`, 
+which returns the 5 most recent submissions with star ratings. To protect user 
+privacy, this public endpoint strictly excludes email addresses.
+
+On the Admin Dashboard (`admin.html`), administrators have a full moderation panel 
+to review submissions, filter by status (Pending, Approved, Rejected), approve 
+or reject them via PATCH endpoints, and delete records with a safety confirmation.
+
+Everything has been verified through our Postman collection and unit tests. 
+Thank you, and I am happy to answer any questions!"
+================================================================================
