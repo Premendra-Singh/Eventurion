@@ -12,7 +12,7 @@
 </head>
 <body>
 <div class="page">
-<header class="hero"><nav class="era-nav"><a class="" href="index.html">Home</a><a class="" href="ancient.html">Ancient India</a><a class="" href="medieval.html">Medieval India</a><a class="active" href="modern.html">Modern India</a><a href="feedback.html">Feedback</a></nav>
+<header class="hero"><nav class="era-nav"><a href="index.html">Home</a><a href="ancient.html">Ancient India</a><a href="medieval.html">Medieval India</a><a class="active" href="modern.html">Modern India</a><a href="index.html#empires-map-section">Empires Map</a><a href="feedback.html">Feedback</a></nav>
 <div class="hero-glow"></div>
 <div class="hero-content">
 <div class="brand"><a href="index.html">EVENTURION</a></div>
@@ -77,8 +77,111 @@
   </div>
 </section>
 <div class="rule"></div>
-<section class="cards"><article class="card" id="chapter-1" data-year="1818"><div class="card-title"><span>1</span><h3>Company Rule &amp; Early Reform</h3></div><div class="date">1800–1856</div><div class="card-content"><p>British East India Company power spread across the subcontinent, while changes in education, social law and transport began to reshape society.</p><img alt="Company Rule &amp; Early Reform" loading="lazy" src="assets/modern-hero.jpg"/></div><a href="#chapter-1">View details ↑</a></article><article class="card" id="chapter-2" data-year="1857"><div class="card-title"><span>2</span><h3>Revolt of 1857</h3></div><div class="date">1857–1858</div><div class="card-content"><p>A major uprising against East India Company rule that led to the British Crown taking direct control of India.</p><img alt="Revolt of 1857" loading="lazy" src="assets/modern-resistance.jpg"/></div><a href="#chapter-2">View details ↑</a></article><article class="card" id="chapter-3" data-year="1905"><div class="card-title"><span>3</span><h3>Nationalist Awakening</h3></div><div class="date">1885–1919</div><div class="card-content"><p>The founding of the Indian National Congress and the Swadeshi movement helped build a nationwide political movement.</p><img alt="Nationalist Awakening" loading="lazy" src="assets/modern-hero.jpg"/></div><a href="#chapter-3">View details ↑</a></article><article class="card" id="chapter-4" data-year="1920"><div class="card-title"><span>4</span><h3>Non-Cooperation &amp; Satyagraha</h3></div><div class="date">1920–1942</div><div class="card-content"><p>Mass campaigns of nonviolent resistance, including the Salt March, mobilised millions against colonial rule.</p><img alt="Non-Cooperation &amp; Satyagraha" loading="lazy" src="assets/modern-satyagraha.jpg"/></div><a href="#chapter-4">View details ↑</a></article><article class="card" id="chapter-5" data-year="1947"><div class="card-title"><span>5</span><h3>Quit India &amp; Independence</h3></div><div class="date">1942–1947</div><div class="card-content"><p>The Quit India movement and the final years of colonial rule culminated in independence in August 1947.</p><img alt="Quit India &amp; Independence" loading="lazy" src="assets/modern-gandhi.jpg"/></div><a href="#chapter-5">View details ↑</a></article><article class="card" id="chapter-6" data-year="1950"><div class="card-title"><span>6</span><h3>Constitution &amp; Republic</h3></div><div class="date">1947–1950</div><div class="card-content"><p>India adopted its Constitution on 26 November 1949 and became a republic on 26 January 1950.</p><img alt="Constitution &amp; Republic" loading="lazy" src="assets/Modern India.png"/></div><a href="#chapter-6">View details ↑</a></article><article class="card" id="chapter-7" data-year="1969"><div class="card-title"><span>7</span><h3>Green Revolution &amp; Space Research</h3></div><div class="date">1960s–1980s</div><div class="card-content"><p>Agricultural innovations raised food production, while ISRO, founded in 1969, advanced India’s space programme.</p><img alt="Green Revolution &amp; Space Research" loading="lazy" src="assets/modern-green.jpg"/></div><a href="#chapter-7">View details ↑</a></article><article class="card" id="chapter-8" data-year="1991"><div class="card-title"><span>8</span><h3>Economic Liberalisation</h3></div><div class="date">1991 onwards</div><div class="card-content"><p>Economic reforms reduced many restrictions on trade and investment, reshaping industry and global integration.</p><img alt="Economic Liberalisation" loading="lazy" src="assets/modern-hero.jpg"/></div><a href="#chapter-8">View details ↑</a></article><article class="card" id="chapter-9" data-year="2015"><div class="card-title"><span>9</span><h3>Digital India</h3></div><div class="date">2000s–2020s</div><div class="card-content"><p>Growth in software, telecommunications and digital public infrastructure transformed services and payments.</p><img alt="Digital India" loading="lazy" src="assets/Modern India.png"/></div><a href="#chapter-9">View details ↑</a></article><article class="card" id="chapter-10" data-year="2023"><div class="card-title"><span>10</span><h3>Space Exploration &amp; New Horizons</h3></div><div class="date">2010s–2020s</div><div class="card-content"><p>Chandrayaan-3 achieved a successful soft landing near the Moon’s south polar region in August 2023.</p><img alt="Space Exploration &amp; New Horizons" loading="lazy" src="assets/modern-lunar.jpg"/></div><a href="#chapter-10">View details ↑</a></article></section>
+
+<section class="stats-section" id="modern-stats-section" aria-label="Modern India demographic and literacy trends">
+  <div class="stats-head">
+    <h2>Modern India Progress &amp; Demographics</h2>
+    <p class="stats-sub">Live data fetched from the World Bank API indicators: Total Population (<code>SP.POP.TOTL</code>) and Adult Literacy Rate (<code>SE.ADT.LITR.ZS</code>). The timeline year is highlighted dynamically.</p>
+  </div>
+  <div id="stats-status" class="stats-status" aria-live="polite">Loading demographic data…</div>
+  <div class="stats-chart-wrap">
+    <canvas id="modern-stats-chart"></canvas>
+  </div>
+  <div id="stats-active-year-badge" class="stats-badge">Active Year: <span>1818</span></div>
+</section>
+
+<section class="cards"><article class="card" id="chapter-1" data-year="1818"><div class="card-title"><span>1</span><h3>Company Rule &amp; Early Reform</h3></div><div class="date">1800–1856</div><div class="card-content"><p>British East India Company power spread across the subcontinent, while changes in education, social law and transport began to reshape society.</p><img alt="Company Rule &amp; Early Reform" loading="lazy" src="assets/modern-hero.jpg"/></div><a href="detail.html?id=modern-1">View details →</a></article><article class="card" id="chapter-2" data-year="1857"><div class="card-title"><span>2</span><h3>Revolt of 1857</h3></div><div class="date">1857–1858</div><div class="card-content"><p>A major uprising against East India Company rule that led to the British Crown taking direct control of India.</p><img alt="Revolt of 1857" loading="lazy" src="assets/modern-resistance.jpg"/></div><a href="detail.html?id=modern-2">View details →</a></article><article class="card" id="chapter-3" data-year="1905"><div class="card-title"><span>3</span><h3>Nationalist Awakening</h3></div><div class="date">1885–1919</div><div class="card-content"><p>The founding of the Indian National Congress and the Swadeshi movement helped build a nationwide political movement.</p><img alt="Nationalist Awakening" loading="lazy" src="assets/modern-hero.jpg"/></div><a href="detail.html?id=modern-3">View details →</a></article><article class="card" id="chapter-4" data-year="1920"><div class="card-title"><span>4</span><h3>Non-Cooperation &amp; Satyagraha</h3></div><div class="date">1920–1942</div><div class="card-content"><p>Mass campaigns of nonviolent resistance, including the Salt March, mobilised millions against colonial rule.</p><img alt="Non-Cooperation &amp; Satyagraha" loading="lazy" src="assets/modern-satyagraha.jpg"/></div><a href="detail.html?id=modern-4">View details →</a></article><article class="card" id="chapter-5" data-year="1947"><div class="card-title"><span>5</span><h3>Quit India &amp; Independence</h3></div><div class="date">1942–1947</div><div class="card-content"><p>The Quit India movement and the final years of colonial rule culminated in independence in August 1947.</p><img alt="Quit India &amp; Independence" loading="lazy" src="assets/modern-gandhi.jpg"/></div><a href="detail.html?id=modern-5">View details →</a></article><article class="card" id="chapter-6" data-year="1950"><div class="card-title"><span>6</span><h3>Constitution &amp; Republic</h3></div><div class="date">1947–1950</div><div class="card-content"><p>India adopted its Constitution on 26 November 1949 and became a republic on 26 January 1950.</p><img alt="Constitution &amp; Republic" loading="lazy" src="assets/Modern India.png"/></div><a href="detail.html?id=modern-6">View details →</a></article><article class="card" id="chapter-7" data-year="1969"><div class="card-title"><span>7</span><h3>Green Revolution &amp; Space Research</h3></div><div class="date">1960s–1980s</div><div class="card-content"><p>Agricultural innovations raised food production, while ISRO, founded in 1969, advanced India’s space programme.</p><img alt="Green Revolution &amp; Space Research" loading="lazy" src="assets/modern-green.jpg"/></div><a href="detail.html?id=modern-7">View details →</a></article><article class="card" id="chapter-8" data-year="1991"><div class="card-title"><span>8</span><h3>Economic Liberalisation</h3></div><div class="date">1991 onwards</div><div class="card-content"><p>Economic reforms reduced many restrictions on trade and investment, reshaping industry and global integration.</p><img alt="Economic Liberalisation" loading="lazy" src="assets/modern-hero.jpg"/></div><a href="detail.html?id=modern-8">View details →</a></article><article class="card" id="chapter-9" data-year="2015"><div class="card-title"><span>9</span><h3>Digital India</h3></div><div class="date">2000s–2020s</div><div class="card-content"><p>Growth in software, telecommunications and digital public infrastructure transformed services and payments.</p><img alt="Digital India" loading="lazy" src="assets/Modern India.png"/></div><a href="detail.html?id=modern-9">View details →</a></article><article class="card" id="chapter-10" data-year="2023"><div class="card-title"><span>10</span><h3>Space Exploration &amp; New Horizons</h3></div><div class="date">2010s–2020s</div><div class="card-content"><p>Chandrayaan-3 achieved a successful soft landing near the Moon’s south polar region in August 2023.</p><img alt="Space Exploration &amp; New Horizons" loading="lazy" src="assets/modern-lunar.jpg"/></div><a href="detail.html?id=modern-10">View details →</a></article></section>
+
+<section class="stats-section quiz-section" id="modern-quiz-section">
+  <div class="stats-head">
+    <h2>Modern India History Challenge &amp; Leaderboard</h2>
+    <p class="stats-sub">Test your knowledge on modern Indian independence, science, and constitution. High scores are recorded into MongoDB.</p>
+  </div>
+  <div id="quiz-container" class="quiz-container">
+    <div id="quiz-question-box" class="quiz-question-box">
+      <div id="quiz-progress" class="quiz-progress">Loading quiz…</div>
+      <h3 id="quiz-question-text" style="margin: 10px 0 16px; font-size: 20px;"></h3>
+      <div id="quiz-options-list" class="quiz-options-list"></div>
+      <p id="quiz-feedback" class="quiz-feedback" hidden></p>
+      <button id="quiz-next-btn" class="button gold" style="display:none; margin-top:14px;" type="button">Next Question →</button>
+    </div>
+    <div id="quiz-results-box" class="quiz-results-box" hidden>
+      <h3>Quiz Completed!</h3>
+      <p id="quiz-final-score" style="font-size: 18px; margin-bottom: 20px;"></p>
+      <form id="quiz-score-form" class="crud-form" style="max-width: 440px; margin: 0 auto;">
+        <div class="field">
+          <label for="player-name-input">Your name for the Top 10 Leaderboard *</label>
+          <input id="player-name-input" required minlength="2" maxlength="60" placeholder="e.g. Vikramaditya">
+        </div>
+        <button type="submit" class="submit-btn">Save Score to Leaderboard</button>
+        <p id="quiz-score-status" class="form-status"></p>
+      </form>
+      <button id="quiz-retry-btn" class="button" style="margin-top:14px;" type="button">Play Again</button>
+    </div>
+  </div>
+
+  <div class="quiz-leaderboard" id="quiz-leaderboard">
+    <h3>🏆 Top 10 Leaderboard (MongoDB /api/modern/scores/top)</h3>
+    <table class="leaderboard-table" id="leaderboard-table">
+      <thead>
+        <tr><th>Rank</th><th>Player</th><th>Score</th><th>Date</th></tr>
+      </thead>
+      <tbody id="leaderboard-body"></tbody>
+    </table>
+  </div>
+
+  <div class="quiz-admin-box">
+    <button id="quiz-toggle-admin-btn" class="btn-small" type="button">⚙️ Manage Quiz Questions (CRUD)</button>
+    <div id="quiz-admin-panel" hidden style="margin-top:16px;">
+      <h4>Create a New Quiz Question (/api/modern/quiz)</h4>
+      <form id="new-question-form" class="crud-form">
+        <div class="field">
+          <label for="q-input">Question (min 5 characters) *</label>
+          <input id="q-input" required minlength="5" placeholder="e.g. In which year was Chandrayaan-3 launched?">
+        </div>
+        <div class="field">
+          <label for="opt-0">Option 1 *</label>
+          <input id="opt-0" required placeholder="Option 1">
+        </div>
+        <div class="field">
+          <label for="opt-1">Option 2 *</label>
+          <input id="opt-1" required placeholder="Option 2">
+        </div>
+        <div class="field">
+          <label for="opt-2">Option 3 *</label>
+          <input id="opt-2" required placeholder="Option 3">
+        </div>
+        <div class="field">
+          <label for="opt-3">Option 4 *</label>
+          <input id="opt-3" required placeholder="Option 4">
+        </div>
+        <div class="field">
+          <label for="ans-select">Correct Option *</label>
+          <select id="ans-select" required>
+            <option value="0">Option 1</option>
+            <option value="1">Option 2</option>
+            <option value="2">Option 3</option>
+            <option value="3">Option 4</option>
+          </select>
+        </div>
+        <button type="submit" class="submit-btn">Add Question</button>
+        <p id="q-form-status" class="form-status"></p>
+      </form>
+
+      <h4>Existing Questions</h4>
+      <div id="quiz-admin-questions-list" class="crud-list"></div>
+    </div>
+  </div>
+</section>
+
+  <footer class="footer">
+    <div class="footer-nav"><a href="medieval.html">← Medieval India</a><a href="feedback.html">Feedback →</a></div>
+  </footer>
 </div>
-<script src="modern-timeline.js" defer></script><script src="modern-interactions.js" defer></script>
+<script src="modern-timeline.js" defer></script>
+<script src="modern-interactions.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="modern-stats.js" defer></script>
+<script src="modern-quiz.js" defer></script>
 </body>
 </html>

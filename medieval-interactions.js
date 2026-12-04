@@ -35,22 +35,12 @@
   toolbar.appendChild(resultCount);
   cardsContainer.parentNode.insertBefore(toolbar, cardsContainer);
 
-  // Generate detail-page URLs using data from this page's cards.
-  cards.forEach(function (card) {
+  // Generate detail-page URLs pointing to detail.html?id=medieval-N
+  cards.forEach(function (card, index) {
     var link = card.querySelector('a');
-    var heading = card.querySelector('h3');
-    var paragraph = card.querySelector('.card-content p');
-    var date = card.querySelector('.date');
-    var image = card.querySelector('img');
-
-    if (link && heading) {
-      var params = new URLSearchParams();
-      params.set('title', heading.textContent.replace(/\n/g, ' ').trim());
-      params.set('description', paragraph ? paragraph.textContent : '');
-      params.set('date', date ? date.textContent : '');
-      params.set('img', image ? image.getAttribute('src') : '');
-      params.set('era', 'Medieval');
-      link.setAttribute('href', 'detail.html?' + params.toString());
+    if (link) {
+      var eventId = 'medieval-' + (index + 1);
+      link.setAttribute('href', 'detail.html?id=' + encodeURIComponent(eventId));
     }
   });
 
