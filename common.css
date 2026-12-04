@@ -1,0 +1,51 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap");
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#080b0e;color:#f5f5f5;font-family:Inter,Arial,sans-serif}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}.page{width:100%;max-width:1650px;margin:auto;min-height:100vh;overflow:hidden;background:radial-gradient(circle at 9% 45%,rgba(12,92,154,.18),transparent 30%),radial-gradient(circle at 80% 11%,rgba(0,83,140,.12),transparent 34%),linear-gradient(105deg,#0e1b27 0%,#101010 48%,#101010 100%)}h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600}.topnav{height:72px;padding:0 58px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.08);position:relative;z-index:5}.brand{font-weight:700;letter-spacing:.03em}.navlinks{display:flex;gap:30px;font-size:13px;color:#9b9893}.navlinks a:hover,.navlinks .active{color:#e7bd24}.eyebrow{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#d3ac1e}.footer{padding:35px 5vw 55px;border-top:1px solid rgba(255,255,255,.15);color:#aaa;font-size:12px}.footer-nav{display:flex;justify-content:space-between}.button{display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.2);padding:13px 22px;border-radius:5px;font-size:12px;letter-spacing:.05em}.button.gold{background:#d9b51f;color:#0b0c0d;border-color:#d9b51f}
+
+/* DOM interaction states used by interactions.js */
+.cards .card.card-selected {
+  outline: 2px solid #e6b91e;
+  outline-offset: 3px;
+}
+.search-empty {
+  grid-column: 1 / -1;
+  padding: 18px 20px;
+  border-left: 2px solid #e6b91e;
+  background: rgba(230, 185, 30, 0.08);
+  color: #f0e4c0;
+}
+.character-count {
+  display: block;
+  margin-top: 6px;
+  color: #aab0b8;
+  font-size: 0.78rem;
+}
+.character-count.needs-more-text {
+  color: #e6b91e;
+}
+.dom-card-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin: 22px 0 16px;
+  padding: 14px 16px;
+  border: 1px solid rgba(230, 185, 30, 0.32);
+  background: rgba(8, 16, 24, 0.62);
+  color: #e8dcae;
+}
+.dom-card-tools label {
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.dom-card-tools input {
+  flex: 1 1 240px;
+  min-width: 180px;
+  padding: 10px 12px;
+  border: 1px solid #6e6250;
+  border-radius: 2px;
+  background: #101a24;
+  color: #f5f0e7;
+  font: inherit;
+}
+.dom-result-count { color: #d9b735; font-size: 0.82rem; }

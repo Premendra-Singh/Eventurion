@@ -35,23 +35,63 @@
   toolbar.appendChild(resultCount);
   cardsContainer.parentNode.insertBefore(toolbar, cardsContainer);
 
-  // Generate detail-page URLs using data from this page's cards.
-  cards.forEach(function (card) {
+  // Generate detail-page URLs pointing to detail.html?id=ancient-N
+  cards.forEach(function (card, index) {
     var link = card.querySelector('a');
-    var heading = card.querySelector('h3');
-    var paragraph = card.querySelector('.card-content p');
-    var date = card.querySelector('.date');
-    var image = card.querySelector('img');
-
-    if (link && heading) {
-      var params = new URLSearchParams();
-      params.set('title', heading.textContent.replace(/\n/g, ' ').trim());
-      params.set('description', paragraph ? paragraph.textContent : '');
-      params.set('date', date ? date.textContent : '');
-      params.set('img', image ? image.getAttribute('src') : '');
-      params.set('era', 'Ancient');
-      link.setAttribute('href', 'detail.html?' + params.toString());
+    if (link) {
+      var eventId = 'ancient-' + (index + 1);
+      link.setAttribute('href', 'detail.html?id=' + encodeURIComponent(eventId));
     }
+  });
+
+  // Fetch Wikipedia summary on each card and show extract with 'Read more' link
+  cards.forEach(function (card) {
+    var wikiTitle = card.getAttribute('data-wiki');
+    var contentBox = card.querySelector('.card-content');
+    if (!wikiTitle || !contentBox) return;
+
+    var wikiBox = document.createElement('div');
+    wikiBox.className = 'card-wiki-box';
+
+    var wikiHeading = document.createElement('strong');
+    wikiHeading.className = 'card-wiki-heading';
+    wikiHeading.textContent = 'Encyclopedic Summary (Wikipedia):';
+
+    var wikiExtract = document.createElement('p');
+    wikiExtract.className = 'card-wiki-extract';
+    wikiExtract.textContent = 'Loading summary from Wikipedia…';
+
+    var wikiLink = document.createElement('a');
+    wikiLink.className = 'card-wiki-link';
+    wikiLink.target = '_blank';
+    wikiLink.rel = 'noopener';
+    wikiLink.textContent = 'Read more on Wikipedia →';
+    wikiLink.style.display = 'none';
+
+    wikiBox.appendChild(wikiHeading);
+    wikiBox.appendChild(wikiExtract);
+    wikiBox.appendChild(wikiLink);
+    contentBox.appendChild(wikiBox);
+
+    fetch('https://en.wikipedia.org/api/rest_v1/page/summary/' + encodeURIComponent(wikiTitle))
+      .then(function (res) {
+        if (!res.ok) throw new Error('Summary unavailable');
+        return res.json();
+      })
+      .then(function (data) {
+        if (data.extract) {
+          wikiExtract.textContent = data.extract;
+          if (data.content_urls && data.content_urls.desktop && data.content_urls.desktop.page) {
+            wikiLink.href = data.content_urls.desktop.page;
+            wikiLink.style.display = 'inline-block';
+          }
+        } else {
+          wikiBox.remove();
+        }
+      })
+      .catch(function () {
+        wikiExtract.textContent = 'Encyclopedic summary temporarily unavailable.';
+      });
   });
 
   var emptyMessage = null;
